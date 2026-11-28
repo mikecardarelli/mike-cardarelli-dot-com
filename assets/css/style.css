@@ -388,7 +388,9 @@ a:hover { text-decoration: underline; }
 .site-title a {
   color: inherit;
 }
-.site-title a:hover { text-decoration: none; }
+.site-title a:hover { text-decoration: underline; }
+.site-title a[aria-current="page"] { cursor: default; }
+.site-title a[aria-current="page"]:hover { text-decoration: none; }
 
 
 /* =============================================================
