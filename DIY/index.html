@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>/* no-flicker theme init */
+  (function(){var s=localStorage.getItem('theme'),d=s?s==='dark':matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';})();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DIY Projects — Mike Cardarelli</title>
+  <meta property="og:title" content="DIY Projects — Mike Cardarelli" />
+  <meta property="og:description" content="Side projects by Mike Cardarelli" />
+  <meta property="og:url" content="https://mikecardarelli.com/DIY/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Spectral:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* Dark mode overrides */
+    [data-theme="dark"],
+    [data-theme="dark"] body    { background: #111; }
+    [data-theme="dark"]         { --color-black: rgba(255,255,255,0.85); --color-blue: #6699ff; }
+    [data-theme="dark"] .bio-row       { border-top-color: #333; }
+    [data-theme="dark"] .bio-entry     { border-bottom-color: #2a2a2a; }
+
+    /* Theme toggle button */
+    #theme-toggle {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-black);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #theme-toggle svg              { width: 20px; height: 20px; display: block; }
+    #theme-toggle .icon-sun        { display: none; }
+    #theme-toggle .icon-moon       { display: block; }
+    [data-theme="dark"] #theme-toggle .icon-sun  { display: block; }
+    [data-theme="dark"] #theme-toggle .icon-moon { display: none; }
+  </style>
+</head>
+<body>
+
+  <button id="theme-toggle" aria-label="Toggle dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+  </button>
+
+  <div class="layout">
+
+    <nav class="nav">
+      <h1 class="site-title"><a href="../">MIKE CARDARELLI</a></h1>
+      <ul class="nav-links">
+        <li><a href="../Work/">Work</a></li>
+        <li><a href="../DIY/" class="active">DIY Projects</a></li>
+        <li><a href="../About/">About</a></li>
+      </ul>
+    </nav>
+
+    <main class="main-bio">
+
+      <h2 class="bio-heading">DIY PROJECTS</h2>
+
+      <div class="diy-filters" role="group" aria-label="Filter projects by type" hidden></div>
+
+      <ul class="diy-grid">
+        <li class="diy-card" data-tags="mapping data">
+          <a href="https://mikecardarelli.github.io/city-henge/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/city-henge/preview.png" alt="" loading="lazy">
+            <span class="diy-title">City Henge</span>
+          </a>
+          <p class="diy-desc">When the sun lines up with city street grids around the world.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Mapping</li><li>Data</li></ul>
+        </li>
+        <li class="diy-card" data-tags="illustration podcast">
+          <a href="https://objkt.com/collections/KT1Ax4tbMp3CQshZi4TuvFRHLHxa1Sot53MJ" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="../assets/images/diy/jdv-episode-art.png" alt="" loading="lazy">
+            <span class="diy-title">JDV Episode Art</span>
+          </a>
+          <p class="diy-desc">Episode artwork for the Joie de Vivek podcast.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Illustration</li><li>Podcast</li></ul>
+        </li>
+        <li class="diy-card" data-tags="podcast sports">
+          <a href="https://joiedevivek.neocities.org/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://joiedevivek.neocities.org/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Joie de Vivek Podcast</span>
+          </a>
+          <p class="diy-desc">A Sacramento Kings podcast hosted by Dave Neuschatz, produced and co-hosted by me.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Podcast</li><li>Sports</li></ul>
+        </li>
+        <li class="diy-card" data-tags="history mapping nyc">
+          <a href="https://oldcore.nyc/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://oldcore.nyc/preview.jpg" alt="" loading="lazy">
+            <span class="diy-title">Oldcore NYC</span>
+          </a>
+          <p class="diy-desc">The definitive list of century-old places to eat and drink in New York City.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>History</li><li>Mapping</li><li>NYC</li></ul>
+        </li>
+        <li class="diy-card" data-tags="sports data">
+          <a href="https://mikecardarelli.github.io/playoff-pain-index/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/playoff-pain-index/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Playoff Pain Index</span>
+          </a>
+          <p class="diy-desc">Ranking the longest active streaks of playoff failure in North American pro sports.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Sports</li><li>Data</li></ul>
+        </li>
+        <li class="diy-card" data-tags="sports data">
+          <a href="https://mikecardarelli.github.io/punt-planet/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/punt-planet/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Punt Planet</span>
+          </a>
+          <p class="diy-desc">Home of the Universal Punt Assessment (TUPA), a punting statistic.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Sports</li><li>Data</li></ul>
+        </li>
+        <li class="diy-card" data-tags="game-design sports">
+          <a href="https://mikecardarelli.github.io/racing-points-pool/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/racing-points-pool/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Racing Points Pool</span>
+          </a>
+          <p class="diy-desc">The world&#x27;s first and only multi-series open-wheel racing pool.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Game design</li><li>Sports</li></ul>
+        </li>
+        <li class="diy-card" data-tags="history mapping sports nyc">
+          <a href="https://mikecardarelli.github.io/ridgewood-queens-sports-history/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/ridgewood-queens-sports-history/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Ridgewood Sports History</span>
+          </a>
+          <p class="diy-desc">Historic sports sites in and around Ridgewood, Queens.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>History</li><li>Mapping</li><li>Sports</li><li>NYC</li></ul>
+        </li>
+        <li class="diy-card" data-tags="mapping history nyc">
+          <a href="https://mikecardarelli.github.io/showpaper-mapped/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/showpaper-mapped/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Showpaper Mapped</span>
+          </a>
+          <p class="diy-desc">A map and list of every venue in NYC&#x27;s Showpaper (2007–2014).</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Mapping</li><li>History</li><li>NYC</li></ul>
+        </li>
+        <li class="diy-card" data-tags="font-design">
+          <a href="https://mikecardarelli.github.io/silo-five-font/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/silo-five-font/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Silo Five Font</span>
+          </a>
+          <p class="diy-desc">Free fonts inspired by graffiti on the Silo No. 5 building in Montreal.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Font design</li></ul>
+        </li>
+        <li class="diy-card" data-tags="game-design sports">
+          <a href="https://mikecardarelli.github.io/soccer-points-pool/" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/soccer-points-pool/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Soccer Points Pool</span>
+          </a>
+          <p class="diy-desc">The world&#x27;s first and only soccer pool with promotion and relegation.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Game design</li><li>Sports</li></ul>
+        </li>
+        <li class="diy-card" data-tags="font-design sports">
+          <a href="https://mikecardarelli.github.io/striscione-font" target="_blank" rel="noopener">
+            <img class="diy-thumb" src="https://mikecardarelli.github.io/striscione-font/preview.png" alt="" loading="lazy">
+            <span class="diy-title">Striscione Font</span>
+          </a>
+          <p class="diy-desc">A free font inspired by the hand-painted banners of Italian calcio fan culture.</p>
+          <ul class="diy-tags" aria-label="Tags"><li>Font design</li><li>Sports</li></ul>
+        </li>
+      </ul>
+
+    </main>
+
+  </div>
+
+  <script>
+  (function(){
+    var grid = document.querySelector('.diy-grid');
+    var bar = document.querySelector('.diy-filters');
+    if (!grid || !bar) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.diy-card'));
+
+    // Build the filter list from the tags on each card, in order of first appearance
+    var tags = [], labels = {}, counts = {};
+    cards.forEach(function(card){
+      var slugs = card.dataset.tags.split(' ');
+      var names = card.querySelectorAll('.diy-tags li');
+      slugs.forEach(function(slug, i){
+        if (!labels[slug]) { tags.push(slug); labels[slug] = names[i].textContent; counts[slug] = 0; }
+        counts[slug]++;
+      });
+    });
+    tags.sort(function(a, b){ return labels[a].localeCompare(labels[b]); });
+
+    function button(slug, label){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.filter = slug;
+      b.textContent = label;
+      bar.appendChild(b);
+    }
+    button('all', 'All');
+    tags.forEach(function(slug){ button(slug, labels[slug]); });
+    bar.hidden = false;
+
+    function apply(slug){
+      if (slug !== 'all' && !labels[slug]) slug = 'all';
+      bar.querySelectorAll('button').forEach(function(b){
+        b.setAttribute('aria-pressed', b.dataset.filter === slug ? 'true' : 'false');
+      });
+      cards.forEach(function(card){
+        card.hidden = slug !== 'all' && card.dataset.tags.split(' ').indexOf(slug) === -1;
+      });
+    }
+
+    bar.addEventListener('click', function(e){
+      var b = e.target.closest('button');
+      if (!b) return;
+      var slug = b.dataset.filter;
+      apply(slug);
+      try { history.replaceState(null, '', slug === 'all' ? location.pathname : '#' + slug); } catch (err) {}
+    });
+
+    apply(location.hash.slice(1) || 'all');
+  })();
+  </script>
+  <script>
+  (function(){
+    var btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', function(){
+      var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem('theme', next);
+    });
+  })();
+  </script>
+
+</body>
+</html>

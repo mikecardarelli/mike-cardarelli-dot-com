@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>/* no-flicker theme init */
+  (function(){var s=localStorage.getItem('theme'),d=s?s==='dark':matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';})();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work — Mike Cardarelli</title>
+  <meta property="og:title" content="Work — Mike Cardarelli" />
+  <meta property="og:description" content="An index of products Mike Cardarelli has helped launch" />
+  <meta property="og:url" content="https://mikecardarelli.com/Work/" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Spectral:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* Dark mode overrides */
+    [data-theme="dark"],
+    [data-theme="dark"] body    { background: #111; }
+    [data-theme="dark"]         { --color-black: rgba(255,255,255,0.85); --color-blue: #6699ff; }
+    [data-theme="dark"] .bio-row       { border-top-color: #333; }
+    [data-theme="dark"] .bio-entry     { border-bottom-color: #2a2a2a; }
+
+    /* Theme toggle button */
+    #theme-toggle {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      width: 28px;
+      height: 28px;
+      padding: 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-black);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #theme-toggle svg              { width: 20px; height: 20px; display: block; }
+    #theme-toggle .icon-sun        { display: none; }
+    #theme-toggle .icon-moon       { display: block; }
+    [data-theme="dark"] #theme-toggle .icon-sun  { display: block; }
+    [data-theme="dark"] #theme-toggle .icon-moon { display: none; }
+  </style>
+</head>
+<body>
+
+  <button id="theme-toggle" aria-label="Toggle dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+  </button>
+
+  <div class="layout">
+
+    <nav class="nav">
+      <h1 class="site-title"><a href="../">MIKE CARDARELLI</a></h1>
+      <ul class="nav-links">
+        <li><a href="../Work/" class="active">Work</a></li>
+        <li><a href="../DIY/">DIY Projects</a></li>
+        <li><a href="../About/">About</a></li>
+      </ul>
+    </nav>
+    <main class="main-bio">
+
+      <h2 class="bio-heading">WORK</h2>
+
+      <p class="work-intro">Selected products I've helped launch. Expand a row for details.</p>
+
+      <div class="project-index">
+        <div class="index-head" aria-hidden="true">
+          <span>Year</span><span>Product</span><span>Company</span><span>Role</span><span>Type</span><span></span>
+        </div>
+        <details class="index-row">
+          <summary data-meta="Opentrons · Lead PM · 2025">
+            <span class="index-year">2025</span>
+            <span class="index-product">Protocol Designer v8.5</span>
+            <span class="index-company">Opentrons</span>
+            <span class="index-role">Lead PM</span>
+            <span class="index-type">Web app</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <dl class="index-detail">
+              <dt>Problem</dt>
+              <dd>Protocol Designer let scientists build protocols without writing code, but once a protocol outgrew the visual editor, they had to start over from scratch in Python.</dd>
+              <dt>My role</dt>
+              <dd>Lead PM for Protocol Designer, working with design, engineering, and application scientists from discovery through launch.</dd>
+              <dt>What I built</dt>
+              <dd>Python protocol export, so protocols designed in Protocol Designer's no-code editor can be opened and extended in code. We kept the visual editor as the starting point and made code the next step, not a replacement.</dd>
+              <dt>Outcome</dt>
+              <dd>Protocol Designer stopped being a dead end for complex work: scientists can start visually and finish in Python without rebuilding anything.</dd>
+            </dl>
+        </details>
+        <details class="index-row">
+          <summary data-meta="Opentrons · Director · 2024">
+            <span class="index-year">2024</span>
+            <span class="index-product">OpentronsAI</span>
+            <span class="index-company">Opentrons</span>
+            <span class="index-role">PM Director</span>
+            <span class="index-type">AI tool</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <dl class="index-detail">
+              <dt>Problem</dt>
+              <dd>Most scientists aren't programmers, and writing a Python protocol was one of the biggest barriers to getting started with an Opentrons robot.</dd>
+              <dt>My role</dt>
+              <dd>Led product for the launch in an IC role while serving as Director of Product, working with engineering, design, and application scientists to define what the tool should and shouldn't do.</dd>
+              <dt>What I built</dt>
+              <dd>A generative AI tool that turns a plain-language description of an experiment into a runnable Opentrons protocol.</dd>
+              <dt>Outcome</dt>
+              <dd>Gave scientists a faster path from an idea to a working protocol. Later releases enabled some OpentronsAI protocols to open directly in Protocol Designer for visual editing.</dd>
+            </dl>
+        </details>
+        <details class="index-row">
+          <summary data-meta="Opentrons · Director · 2023">
+            <span class="index-year">2023</span>
+            <span class="index-product">Opentrons Flex</span>
+            <span class="index-company">Opentrons</span>
+            <span class="index-role">PM Director</span>
+            <span class="index-type">Lab robot</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <dl class="index-detail">
+              <dt>Problem</dt>
+              <dd>The OT-2 made lab automation affordable for small labs, but growing labs needed higher throughput, more walk-away time, and hardware they could reconfigure for different workflows.</dd>
+              <dt>My role</dt>
+              <dd>Led product management and scoping for the launch. Worked across hardware, software, and commercial teams to decide what shipped at launch and what came after.</dd>
+              <dt>What I built</dt>
+              <dd>A new liquid-handling robot with a touchscreen, swappable 1-, 8-, and 96-channel pipettes, a plate gripper, and on-deck modules, plus software support across the Opentrons App and Protocol Designer.</dd>
+              <dt>Outcome</dt>
+              <dd>Flex launched in 2023 with ready-made workstations for NGS, protein purification, and aliquoting, and became Opentrons' flagship robot.</dd>
+            </dl>
+        </details>
+        <details class="index-row">
+          <summary data-meta="Postlight · Senior PM · 2021">
+            <span class="index-year">2021</span>
+            <span class="index-product">Mailchimp developer site</span>
+            <span class="index-company">Postlight</span>
+            <span class="index-role">Senior PM</span>
+            <span class="index-type">Web</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>A new developer site for Mailchimp. I ran user research (interviews, competitive audits, surveys) and worked with design, content strategy, and engineering from concept to build.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="UW MHCI+D · Researcher + designer · 2019">
+            <span class="index-year">2019</span>
+            <span class="index-product">Programmable</span>
+            <span class="index-company">UW MHCI+D</span>
+            <span class="index-role">Researcher + designer</span>
+            <span class="index-type">Research + prototype</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>A 22-week capstone for the University of Washington's Master of Human-Computer Interaction + Design program, mentored by IDEO. Our three-person team asked how public libraries could build stronger communities. Interviews with 16 librarians and library leaders, plus a participatory design workshop with 18 library staff, showed that programs are hard to evaluate because their outcomes live in stories, not single data points. We designed a tool for capturing those outcomes, taking it from storyboards and paper prototypes to a tested, clickable Figma prototype.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="Work &amp; Co · Research lead · 2017">
+            <span class="index-year">2017</span>
+            <span class="index-product">Alaska Airlines inflight</span>
+            <span class="index-company">Work &amp; Co</span>
+            <span class="index-role">Research lead</span>
+            <span class="index-type">Research</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>The research track of a strategy and design project for Alaska Airlines' next digital inflight experience: stakeholder, guest, and crew interviews, competitive audit flights, and guest surveys.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="Work &amp; Co · Senior PM · 2016">
+            <span class="index-year">2016</span>
+            <span class="index-product">Aeromexico.com</span>
+            <span class="index-company">Work &amp; Co</span>
+            <span class="index-role">Senior PM</span>
+            <span class="index-type">Web</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>A new eCommerce site for Aeromexico. I coordinated the design and engineering teams that built it.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · PM · 2014">
+            <span class="index-year">2014</span>
+            <span class="index-product">MakerBot Desktop</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">PM</span>
+            <span class="index-type">Desktop app</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>The app that replaced MakerWare, launched alongside the fifth-generation 3D printers. Across MakerWare and MakerBot Desktop, I managed 35 incremental releases.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · PM · 2014">
+            <span class="index-year">2014</span>
+            <span class="index-product">5th-Gen Replicator series</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">PM</span>
+            <span class="index-type">3D printers</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>MakerBot's fifth-generation printers: the Replicator, Replicator Mini, and Replicator Z18. I managed the desktop software and firmware work that supported them.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · PM · 2013">
+            <span class="index-year">2013</span>
+            <span class="index-product">Digitizer</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">PM</span>
+            <span class="index-type">3D scanner</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>MakerBot's desktop 3D scanner, launched in October 2013. I managed the MakerWare releases that added scanning support.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · PM · 2012">
+            <span class="index-year">2012</span>
+            <span class="index-product">MakerWare</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">PM</span>
+            <span class="index-type">Desktop app</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>MakerBot's desktop app for preparing and sending 3D prints, launched alongside the Replicator 2. I led QA for the 1.0 launch, one of eight software and firmware releases I tested, then took it over as product manager through the 2.x releases.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · QA Engineer · 2012">
+            <span class="index-year">2012</span>
+            <span class="index-product">Replicator 2 &amp; 2X</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">QA Engineer</span>
+            <span class="index-type">3D printers</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>MakerBot's Replicator 2 and Replicator 2X printers, launched together. I did QA testing on both.</p>
+            </div>
+        </details>
+        <details class="index-row">
+          <summary data-meta="MakerBot · Assembly &amp; QA · 2012">
+            <span class="index-year">2012</span>
+            <span class="index-product">Replicator 1</span>
+            <span class="index-company">MakerBot</span>
+            <span class="index-role">Assembly &amp; QA</span>
+            <span class="index-type">3D printer</span>
+            <span class="index-toggle" aria-hidden="true"></span>
+          </summary>
+            <div class="index-detail">
+              <p>MakerBot's first Replicator printer. I worked on the electronics stage assembly and QA testing.</p>
+            </div>
+        </details>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script>
+  (function(){
+    var btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', function(){
+      var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      localStorage.setItem('theme', next);
+    });
+  })();
+  </script>
+
+</body>
+</html>
