@@ -499,8 +499,9 @@ a:hover { text-decoration: underline; }
 }
 
 .project-index {
-  --index-cols: 64px minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 1.15fr) minmax(0, 1.1fr) 20px;
-  --index-gap: 20px;
+  --index-year: 48px;
+  --index-cols: var(--index-year) minmax(0, 3.1fr) minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.45fr) 20px;
+  --index-gap: 16px;
   max-width: 1100px;
 }
 
@@ -530,7 +531,7 @@ a:hover { text-decoration: underline; }
   padding: 12px 0;
   font-family: var(--font-serif);
   font-weight: 300;
-  font-size: 18px;
+  font-size: 16px;
 }
 .index-row > summary::-webkit-details-marker { display: none; }
 .index-row > summary:hover .index-product { text-decoration: underline; }
@@ -541,7 +542,7 @@ a:hover { text-decoration: underline; }
 
 .index-product {
   font-weight: 400;
-  font-size: 20px;
+  font-size: 19px;
 }
 
 .index-toggle::before {
@@ -554,7 +555,7 @@ a:hover { text-decoration: underline; }
 .index-row[open] .index-toggle::before { content: "\2212"; }
 
 .index-detail {
-  margin-left: calc(64px + var(--index-gap));
+  margin-left: calc(var(--index-year) + var(--index-gap));
   padding: 0 0 22px;
   max-width: 44em;
 }
